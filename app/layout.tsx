@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   title: 'Pixel — Your Voice. Your Assistant. Your Intelligence.',
-  description: 'Meet Pixel, a Python-powered desktop voice assistant. Explore its voice interface, smart commands, modular architecture, and what is coming next.',
+  description: 'Explore Pixel, an illustrative showcase of a Python and Tkinter voice assistant, with interactive command simulation, architecture, project structure, and roadmap.',
   generator: 'Pixel Project',
   icons: {
     icon: [
